@@ -1,0 +1,21 @@
+@import "tailwindcss";
+/* @plugin "@heroui/react"; */
+
+@variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-hero: #273c5c;
+  --bg-features: #d4e4fc;
+}
+
+
+
+/* 
+echo "# digital_timer" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Rafiul-goni-rayhan/digital_timer.git
+git push -u origin main
+*/
