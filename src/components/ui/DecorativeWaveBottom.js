@@ -1,9 +1,9 @@
 'use client';
 import React from 'react';
 
-export default function WaveTop() {
+export default function DecorativeWaveBottom() {
   return (
-    <div className="w-full h-[25px] bg-[#273c5c] dark:bg-gray-950 overflow-hidden leading-[0]">
+    <div className="w-full h-[25px] bg-[#273c5c] dark:bg-gray-950 overflow-hidden rotate-180 leading-[0]">
       <svg 
         xmlns="http://www.w3.org/2000/svg" 
         viewBox="0 0 283.5 27.8" 

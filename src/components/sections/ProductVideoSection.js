@@ -2,7 +2,7 @@
 import React from "react";
 import { Button } from "@heroui/react";
 
-export default function FeaturesVideo() {
+export default function ProductVideoSection() {
   
   const deviceList = [
     "পুকুরে ব্যবহৃত এয়ারেটর",

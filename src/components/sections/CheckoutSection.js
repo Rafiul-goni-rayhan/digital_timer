@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import { Button } from "@heroui/react";
 import Image from 'next/image';
 
-export default function CheckoutForm() {
+export default function CheckoutSection() {
  
   const [quantity, setQuantity] = useState(1);
   const [isProductChecked, setIsProductChecked] = useState(true);

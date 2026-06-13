@@ -2,7 +2,7 @@
 import React from 'react';
 import { Button } from "@heroui/react";
 
-export default function DetailedBenefits() {
+export default function BenefitsSection() {
   const benefitsList = [
     "যেকোন ইলেকট্রনিক্স যন্ত্র এটির মাধ্যমে নিজের সুবিধামত On/Off করা যায়।",
     "এটির সাহায্যে আপনার কারেন্ট, বাড়িয়ে, বাঁচিয়ে কমানো অটোমেটিক উপায়ে সম্ভব।",

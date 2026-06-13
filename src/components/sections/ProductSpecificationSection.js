@@ -2,7 +2,7 @@
 import React from "react";
 import { Button } from "@heroui/react";
 
-export default function Specification() {
+export default function ProductSpecificationSection() {
   const specs = [
     {
       label: "পণ্যের নাম",

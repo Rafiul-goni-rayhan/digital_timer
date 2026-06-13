@@ -2,7 +2,7 @@
 import React, { useState, useEffect } from "react";
 import { Button } from "@heroui/react";
 
-export default function HeaderHero() {
+export default function HeroSection() {
   const allImages = [
     { id: 0, src: "/img_3.png", alt: "View 1" },
     { id: 1, src: "/img_2.png", alt: "View 2" },

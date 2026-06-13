@@ -1,7 +1,7 @@
 'use client';
 import React, { useState, useEffect } from 'react';
 
-export default function ThemeToggle() {
+export default function ThemeToggleButton() {
   const [darkMode, setDarkMode] = useState(false);
 
   useEffect(() => {
